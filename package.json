@@ -1,0 +1,33 @@
+{
+  "name": "dayjs-time-window",
+  "version": "1.0.3",
+  "description": "Utility for managing time windows and calculating remaining time using dayjs.",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test:local": "ts-node src/test.ts"
+  },
+  "keywords": [
+    "dayjs",
+    "time",
+    "window",
+    "utility"
+  ],
+  "author": "",
+  "license": "ISC",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "type": "module",
+  "dependencies": {
+    "dayjs": "^1.11.19"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
